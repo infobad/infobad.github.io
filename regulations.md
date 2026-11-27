@@ -4,8 +4,8 @@ title: Normativa
 permalink: /regulations/
 ---
 [bwf]: http://bwfcorporate.com/ "Badminton World Federation"
-[bwflb]: http://system.bwf.website/documents/folder_1_81/Regulations/Laws/Part%20II%20Section%201A%20-%20Laws%20of%20Badminton%20-%20June%202016%20Revised%202.pdf "Laws of Badminton"
-[bwfsrb]: http://system.bwf.website/documents/folder_1_81/Regulations/Simplified-Rules/Simplified%20Rules%20of%20Badminton%20-%20Dec%202015.pdf "Simplified Rules of Badminton"
+[bwflb]: https://www.worldbadminton.com/rules/documents/20210524_rulesBooklet.pdf "Laws of Badminton"
+[bwfsrb]: https://system.bwfbadminton.com/documents/folder_1_81/Regulations/Simplified-Rules/Simplified%20Rules%20of%20Badminton%20-%20Dec%202015.pdf "Simplified Rules of Badminton"
 
 # Campo per il Badminton
 
@@ -21,27 +21,29 @@ Le regole del gioco complete sono scaricabili dal [sito della Badminton World Fe
 
 Segue una libera traduzione. Il documento originale in lingua inglese è scaricabile [qui][bwfsrb] dal [sito della BWF][bwf].
 
+*Nota: Questa pagina descrive le regole del gioco valide a partire dal 4 gennaio 2027.*
+
 ## Punteggio ##
 
-* In una partita si gioca al meglio di 3 set da 21 punti ciascuno.
+* In una partita si gioca al meglio di 3 set da 15 punti ciascuno.
 
 * A ogni servizio effettuato corrisponde un punto segnato.
 
 * Il lato vincitore di uno scambio aggiunge un punto al proprio punteggio.
 
-* Sul 20 pari il lato che guadagna 2 punti consecutivi si aggiudica il set.
+* Sul 14 pari il lato che guadagna 2 punti consecutivi si aggiudica il set.
 
-* Sul 29 pari il lato che per primo arriva a 30 si aggiudica il set.
+* Sul 20 pari il lato che per primo arriva a 21 si aggiudica il set.
 
 * Il lato che vince un set serve per primo al set successivo.
 
 ## Intervallo e cambio delle parti ##
 
-* Quando il lato vincente raggiunge gli 11 punti, i giocatori hanno 60 secondi di intervallo.
+* Quando il lato vincente raggiunge gli 8 punti, i giocatori hanno 60 secondi di intervallo.
 
 * È permesso un intervallo di due minuti fra i set.
 
-* Durante il terzo set i giocatori scambiano le parti quando il lato vincente raggiunge gli 11 punti.
+* Durante il terzo set i giocatori scambiano le parti quando il lato vincente raggiunge gli 8 punti.
 
 ## Servizio nel singolare ##
 
