@@ -4,6 +4,9 @@ title: Storia
 permalink: /history/
 ---
 
+* TOC
+{:toc}
+
 Badminton Motus nasce dalla volontà di un gruppo di appassionati di continuare a praticare badminton insieme, in un ambiente adatto alle proprie esigenze, con un buon livello di gioco e senza rinunciare al piacere della socialità.
 
 ## Le origini

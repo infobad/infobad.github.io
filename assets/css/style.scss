@@ -116,6 +116,10 @@ img {
   height: auto;
 }
 
+#markdown-toc ul ul {
+  display: none;
+}
+
 #markdown-toc ul ul ul {
   display: none;
 }

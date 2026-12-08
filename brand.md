@@ -3,6 +3,9 @@ title: Identità visiva e brand kit
 permalink: /brand/
 ---
 
+* TOC
+{:toc}
+
 Il marchio **MOTUS BADMINTON** racchiude la storia e la crescita della nostra associazione: dal primo simbolo illustrativo nato con i primi allenamenti fino all'attuale identità tipografica, pensata per garantire massima leggibilità, autorevolezza e versatilità su divise, materiali stampati e canali digitali.
 
 ## L'evoluzione del logo
