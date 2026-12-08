@@ -2,28 +2,24 @@
 layout: home
 ---
 
-<div class="home">
+<header class="post-header">
+  <h1 class="post-title">Ultimi post</h1>
+</header>
 
-  <header class="post-header">
-    <h1 class="post-title">Ultimi post</h1>
-  </header>
+<p class="home-intro">
+  Aggiornamenti e comunicazioni dell'Associazione Badminton Motus (livello intermedio-avanzato, 18+).
+</p>
 
-  <p class="home-intro">
-    Aggiornamenti e comunicazioni dell'Associazione Badminton Motus (livello intermedio-avanzato, 18+).
-  </p>
+{% assign mesi = "gennaio,febbraio,marzo,aprile,maggio,giugno,luglio,agosto,settembre,ottobre,novembre,dicembre" | split: "," %}
 
-  {% assign mesi = "gennaio,febbraio,marzo,aprile,maggio,giugno,luglio,agosto,settembre,ottobre,novembre,dicembre" | split: "," %}
-
-  <ul class="post-list">
-    {% for post in site.posts %}
-      {% assign mese_index = post.date | date: "%-m" | minus: 1 %}
-      <li>
-        <span class="post-meta">{{ post.date | date: "%-d" }} {{ mesi[mese_index] }} {{ post.date | date: "%Y" }}</span>
-        <h3 class="post-list-title">
-          <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
-        </h3>
-      </li>
-    {% endfor %}
-  </ul>
-
-</div>
+<ul class="post-list">
+  {% for post in site.posts %}
+    {% assign mese_index = post.date | date: "%-m" | minus: 1 %}
+    <li>
+      <span class="post-meta">{{ post.date | date: "%-d" }} {{ mesi[mese_index] }} {{ post.date | date: "%Y" }}</span>
+      <h3 class="post-list-title">
+        <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+      </h3>
+    </li>
+  {% endfor %}
+</ul>

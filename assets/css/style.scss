@@ -118,7 +118,7 @@ a:hover {
   margin-top: 1.4rem;
 }
 
-/* Homepage compatta e leggibile */
+/* Homepage compatta e leggibile (mesi in italiano) */
 .home .post-list {
   margin-left: 0;
   list-style: none;
@@ -144,6 +144,11 @@ a:hover {
 .home .post-meta {
   font-size: 0.85rem;
   color: #57606a;
+}
+
+/* Nasconde la lista automatica di Minima (figlio diretto di .home) */
+.home > .post-list {
+  display: none;
 }
 
 /* Tabelle leggibili */
@@ -195,10 +200,4 @@ img {
 
 html {
   scroll-behavior: smooth;
-}
-
-/* Nasconde la lista automatica di Minima fuori dal wrapper .home personalizzato */
-.page-content > .post-list,
-.page-content > .post-list-heading {
-  display: none;
 }
