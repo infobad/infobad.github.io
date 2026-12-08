@@ -4,9 +4,13 @@
 @import "minima/skins/{{ site.minima.skin | default: 'classic' }}";
 @import "minima/initialize";
 
+/* Header e brand */
 .site-header {
   border-top: 4px solid #0038A8;
   border-bottom: 1px solid #e8e8e8;
+  background-color: #ffffff;
+  position: relative;
+  z-index: 100;
 }
 
 .site-title,
@@ -22,16 +26,21 @@
   margin-right: 8px;
 }
 
+/* Navigazione desktop e fix menu mobile */
+.site-nav {
+  background-color: #ffffff;
+}
+
 .site-nav .page-link {
   display: inline-block;
   margin-left: 16px;
+  color: #111111;
 }
 
 .site-nav .page-link:first-child {
   margin-left: 0;
 }
 
-.site-nav .page-link,
 .site-nav .page-link:visited {
   color: #111111;
 }
@@ -41,6 +50,52 @@
   border-bottom: 2px solid #F2B705;
 }
 
+@media screen and (max-width: 600px) {
+  .site-nav {
+    position: static;
+    float: right;
+    background-color: #ffffff;
+  }
+
+  .site-nav .menu-icon {
+    display: block;
+    float: right;
+    width: 36px;
+    height: 26px;
+    line-height: 0;
+    padding-top: 4px;
+    text-align: center;
+    cursor: pointer;
+  }
+
+  .site-nav .trigger {
+    clear: both;
+    display: none;
+    position: static;
+    width: 100%;
+    background-color: #ffffff;
+    border-top: 1px solid #e8e8e8;
+    padding: 0.5rem 0;
+  }
+
+  .site-nav input[type="checkbox"]:checked ~ .trigger {
+    display: block;
+  }
+
+  .site-nav .page-link {
+    display: block;
+    padding: 0.45rem 0;
+    margin-left: 0;
+    border-bottom: none;
+  }
+
+  .site-nav .page-link:hover {
+    border-bottom: none;
+    color: #0038A8;
+  }
+}
+
+/* Link generali */
 a,
 a:visited {
   color: #0038A8;
@@ -91,7 +146,7 @@ a:hover {
   color: #57606a;
 }
 
-/* Tabelle leggibili (es. tabella quote nel Regolamento interno) */
+/* Tabelle leggibili */
 table {
   width: 100%;
   border-collapse: collapse;
@@ -110,7 +165,7 @@ td {
   padding: 0.55rem 0.8rem;
 }
 
-/* Immagini responsive senza sbordare su schermi piccoli */
+/* Immagini responsive */
 img {
   max-width: 100%;
   height: auto;
@@ -140,4 +195,10 @@ img {
 
 html {
   scroll-behavior: smooth;
+}
+
+/* Nasconde la lista automatica di Minima fuori dal wrapper .home personalizzato */
+.page-content > .post-list,
+.page-content > .post-list-heading {
+  display: none;
 }
