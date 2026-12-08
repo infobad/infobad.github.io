@@ -1,6 +1,9 @@
 ---
 ---
 
+@import "minima/skins/{{ site.minima.skin | default: 'classic' }}";
+@import "minima/initialize";
+
 .site-header {
   border-top: 4px solid #0038A8;
   border-bottom: 1px solid #e8e8e8;
@@ -19,9 +22,7 @@
 
 .site-nav .page-link:hover {
   color: #0038A8;
-  text-decoration: underline;
-  text-decoration-color: #F2B705;
-  text-decoration-thickness: 2px;
+  border-bottom: 2px solid #F2B705;
 }
 
 a,
