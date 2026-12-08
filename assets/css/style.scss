@@ -232,7 +232,7 @@ img {
   height: auto;
 }
 
-/* Separatori e TOC automatico */
+/* Separatori e TOC automatico allineati */
 .page-content hr,
 .post-content hr {
   border: 0;
@@ -240,17 +240,22 @@ img {
   margin: 1.75rem 0;
 }
 
-.page-content #markdown-toc {
+.page-content #markdown-toc,
+.post-content #markdown-toc {
   background-color: transparent;
+  border: 0;
+  border-bottom: 1px solid #d0d7de;
+  border-bottom-color: #d0d7de;
   margin-left: 0;
   padding-left: 1.5rem;
   padding-bottom: 1.5rem;
   margin-bottom: 1.75rem;
-  border-bottom: 1px solid #d0d7de;
 }
 
 .page-content #markdown-toc ul ul,
-.page-content #markdown-toc ul ul ul {
+.page-content #markdown-toc ul ul ul,
+.post-content #markdown-toc ul ul,
+.post-content #markdown-toc ul ul ul {
   display: none;
 }
 
