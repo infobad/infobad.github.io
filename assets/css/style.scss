@@ -116,10 +116,22 @@ img {
   height: auto;
 }
 
-#markdown-toc ul ul {
-  display: none;
+/* Separatori orizzontali coerenti */
+.page-content hr,
+.post-content hr {
+  border: 0;
+  border-top: 1px solid #e7e7e7;
+  margin: 1.75rem 0;
 }
 
+/* Indice automatico Kramdown (TOC) con linea inferiore */
+#markdown-toc {
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.75rem;
+  border-bottom: 1px solid #e7e7e7;
+}
+
+#markdown-toc ul ul,
 #markdown-toc ul ul ul {
   display: none;
 }
