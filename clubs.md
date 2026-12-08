@@ -12,7 +12,7 @@ permalink: /clubs/
 [sis]: https://sisport.ch/badminton/ "SISPORT"
 [ssu]: https://sport.usi.ch/it/attivita/badminton "Servizio Sport USI e SUPSI"
 
-# In Ticino #
+## In Ticino
 
 * [Badminton Ticino][bt] (pagina cappello per varie associazioni)
 
@@ -30,6 +30,6 @@ permalink: /clubs/
 
 * [Società Atletica e Ginnastica Gordola][sag]
 
-# In Italia #
+## In Italia
 
 * [Badminton Club Milano][bcm]

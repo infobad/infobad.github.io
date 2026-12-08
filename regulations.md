@@ -7,23 +7,23 @@ permalink: /regulations/
 [bwflb]: https://www.worldbadminton.com/rules/documents/20210524_rulesBooklet.pdf "Laws of Badminton"
 [bwfsrb]: https://system.bwfbadminton.com/documents/folder_1_81/Regulations/Simplified-Rules/Simplified%20Rules%20of%20Badminton%20-%20Dec%202015.pdf "Simplified Rules of Badminton"
 
-# Campo per il Badminton
+## Campo per il Badminton
 
 Le dimensioni del campo sono stabilite dalla [Badminton World Federation (BWF)][bwf]. L'illustrazione che segue è liberamente tratta da Internet.
 
 ![Dimensioni del campo](/assets/court_dimensions.jpg)
 
-# Regole del Badminton #
+## Regole del Badminton
 
 Le regole del gioco complete sono scaricabili dal [sito della Badminton World Federation (BWF)][bwf] in lingua inglese [qui][bwflb].
 
-# Regole del Badminton semplificate #
+## Regole del Badminton semplificate
 
 Segue una libera traduzione. Il documento originale in lingua inglese è scaricabile [qui][bwfsrb] dal [sito della BWF][bwf].
 
 *Nota: Questa pagina descrive le regole del gioco valide a partire dal 4 gennaio 2027.*
 
-## Punteggio ##
+### Punteggio
 
 * In una partita si gioca al meglio di 3 set da 15 punti ciascuno.
 
@@ -37,7 +37,7 @@ Segue una libera traduzione. Il documento originale in lingua inglese è scarica
 
 * Il lato che vince un set serve per primo al set successivo.
 
-## Intervallo e cambio delle parti ##
+### Intervallo e cambio delle parti
 
 * Quando il lato vincente raggiunge gli 8 punti, i giocatori hanno 60 secondi di intervallo.
 
@@ -45,7 +45,7 @@ Segue una libera traduzione. Il documento originale in lingua inglese è scarica
 
 * Durante il terzo set i giocatori scambiano le parti quando il lato vincente raggiunge gli 8 punti.
 
-## Servizio nel singolare ##
+### Servizio nel singolare
 
 * All'inizio del set (0-0) e quando il punteggio del servente è pari, quest'ultimo serve dal lato destro del proprio campo. Quando il punteggio del servente è dispari, quest'ultimo serve dal lato sinistro del proprio campo.
 
@@ -53,7 +53,7 @@ Segue una libera traduzione. Il documento originale in lingua inglese è scarica
 
 * Quando il ricevente vince uno scambio, guadagna un punto e diventa il nuovo servente. Il servizio verrà giocato a destra o sinistra in base al punteggio pari o dispari del giocatore.
 
-## Servizio nel doppio ##
+### Servizio nel doppio
 
 * Ogni coppia di giocatori ha un solo 'servizio'.
 
@@ -67,7 +67,7 @@ Segue una libera traduzione. Il documento originale in lingua inglese è scarica
 
 * I giocatori non si scambiano le rispettive aree di servizio fintanto non segnano un punto mentre hanno il servizio.
 
-### Esempio concreto ###
+#### Esempio concreto
 
 A & B giocano in doppio contro C & D. A & B hanno vinto il lancio in aria del volano e hanno scelto di servire. A serve verso C. A è il servente iniziale mentre C è il ricevente iniziale.
 
