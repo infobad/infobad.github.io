@@ -115,17 +115,3 @@ img {
   max-width: 100%;
   height: auto;
 }
-
-/* Titolo principale della homepage identico allo stile di layout: page */
-.home .page-heading,
-.home .post-title,
-.home h1 {
-  color: var(--minima-heading-color);
-  text-align: center;
-  font-size: 2.625rem;
-  font-weight: 400;
-  letter-spacing: -1px;
-  line-height: 1.15;
-  margin-top: 0;
-  margin-bottom: 10px;
-}
