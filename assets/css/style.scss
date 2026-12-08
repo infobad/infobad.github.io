@@ -70,12 +70,16 @@ body {
   border-bottom: 2px solid #F2B705;
 }
 
-/* Menu mobile */
+/* Menu mobile pulito (senza doppie icone o riquadri sfasati) */
 @media screen and (max-width: 600px) {
   .site-nav {
     position: static;
     float: right;
     background-color: #ffffff;
+  }
+
+  .site-nav > label:not([for="nav-trigger"]) {
+    display: none !important;
   }
 
   .site-nav label[for="nav-trigger"] {
@@ -84,8 +88,30 @@ body {
     justify-content: center;
     float: right;
     width: 36px;
-    height: 30px;
+    height: 36px;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: transparent;
     color: #0038A8;
+  }
+
+  .site-nav label[for="nav-trigger"]::before,
+  .site-nav label[for="nav-trigger"]::after,
+  .site-nav .menu-icon::before,
+  .site-nav .menu-icon::after {
+    display: none !important;
+    content: none !important;
+  }
+
+  .site-nav .menu-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    border: none;
+    background: transparent;
   }
 
   .site-nav .menu-icon svg {
@@ -172,25 +198,31 @@ a:hover {
   display: none;
 }
 
-/* Tabelle e immagini */
+/* Tabelle leggibili con intestazione Blu Reale */
 table {
   width: 100%;
   border-collapse: collapse;
   margin: 1.25rem 0;
 }
 
+table th,
+table thead th,
 th {
-  background-color: #0038A8;
-  color: #ffffff;
+  background-color: #0038A8 !important;
+  color: #ffffff !important;
   text-align: left;
   padding: 0.6rem 0.8rem;
+  border-bottom: 1px solid #0038A8;
 }
 
+table td,
 td {
   border-bottom: 1px solid #d0d7de;
   padding: 0.55rem 0.8rem;
+  color: #111111;
 }
 
+/* Immagini responsive */
 img {
   max-width: 100%;
   height: auto;
