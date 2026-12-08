@@ -11,9 +11,10 @@ layout: home
 </p>
 
 {% assign mesi = "gennaio,febbraio,marzo,aprile,maggio,giugno,luglio,agosto,settembre,ottobre,novembre,dicembre" | split: "," %}
+{% assign limite = 5 %}
 
 <ul class="post-list">
-  {% for post in site.posts %}
+  {% for post in site.posts limit: limite %}
     {% assign mese_index = post.date | date: "%-m" | minus: 1 %}
     <li>
       <span class="post-meta">{{ post.date | date: "%-d" }} {{ mesi[mese_index] }} {{ post.date | date: "%Y" }}</span>
@@ -23,3 +24,20 @@ layout: home
     </li>
   {% endfor %}
 </ul>
+
+{% if site.posts.size > limite %}
+  <details class="older-posts">
+    <summary class="older-posts-toggle">Mostra post precedenti ({{ site.posts.size | minus: limite }})</summary>
+    <ul class="post-list older-post-list">
+      {% for post in site.posts offset: limite %}
+        {% assign mese_index = post.date | date: "%-m" | minus: 1 %}
+        <li>
+          <span class="post-meta">{{ post.date | date: "%-d" }} {{ mesi[mese_index] }} {{ post.date | date: "%Y" }}</span>
+          <h3 class="post-list-title">
+            <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+          </h3>
+        </li>
+      {% endfor %}
+    </ul>
+  </details>
+{% endif %}
