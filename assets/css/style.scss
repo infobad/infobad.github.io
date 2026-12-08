@@ -70,12 +70,15 @@ body {
   border-bottom: 2px solid #F2B705;
 }
 
-/* Menu mobile pulito (senza doppie icone o riquadri sfasati) */
+/* Menu mobile in stile originale Minima (tendina compatta a destra) */
 @media screen and (max-width: 600px) {
   .site-nav {
-    position: static;
-    float: right;
-    background-color: #ffffff;
+    position: absolute;
+    top: 9px;
+    right: 7.5px;
+    background-color: transparent;
+    border: none;
+    text-align: right;
   }
 
   .site-nav > label:not([for="nav-trigger"]) {
@@ -93,6 +96,7 @@ body {
     padding: 0;
     border: none;
     background: transparent;
+    cursor: pointer;
     color: #0038A8;
   }
 
@@ -110,8 +114,6 @@ body {
     justify-content: center;
     width: 22px;
     height: 22px;
-    border: none;
-    background: transparent;
   }
 
   .site-nav .menu-icon svg {
@@ -122,13 +124,13 @@ body {
   }
 
   .site-nav .trigger {
-    clear: both;
     display: none;
-    position: static;
-    width: 100%;
+    clear: both;
+    padding: 4px 0;
     background-color: #ffffff;
-    border-top: 1px solid #d0d7de;
-    padding: 0.5rem 0;
+    border: 1px solid #d0d7de;
+    border-radius: 3px;
+    margin-top: 4px;
   }
 
   .site-nav .nav-trigger:checked ~ .trigger {
@@ -137,15 +139,17 @@ body {
 
   .site-nav .page-link {
     display: block;
-    padding: 0.45rem 0;
     margin-left: 0;
-    border-bottom: none;
-    white-space: normal;
+    padding: 5px 14px;
+    line-height: 1.35;
+    font-size: 0.95rem;
+    white-space: nowrap;
   }
 
   .site-nav .page-link:hover {
     border-bottom: none;
     color: #0038A8;
+    background-color: #f6f8fa;
   }
 }
 
