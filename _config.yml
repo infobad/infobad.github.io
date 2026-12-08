@@ -16,7 +16,13 @@ encoding: UTF-8
 timezone: "Europe/Zurich"
 permalink: date
 future: true
-theme: minima
+remote_theme: jekyll/minima
+plugins:
+  - jekyll-remote-theme
+
+minima:
+  skin: auto # opzioni: classic, dark, auto, solarized, solarized-dark
+
 header_pages:
   - about.md
   - history.md
