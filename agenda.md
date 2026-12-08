@@ -40,14 +40,21 @@ permalink: /agenda/
   function formatDate(iso) {
     if (!iso) return "";
     const d = new Date(iso);
-    return d.toLocaleString("it-IT", {
+    const isMidnight = d.getHours() === 0 && d.getMinutes() === 0;
+
+    const options = {
       weekday: "long",
       year:    "numeric",
       month:   "long",
-      day:     "numeric",
-      hour:    "2-digit",
-      minute:  "2-digit"
-    });
+      day:     "numeric"
+    };
+
+    if (!isMidnight) {
+      options.hour   = "2-digit";
+      options.minute = "2-digit";
+    }
+
+    return d.toLocaleString("it-IT", options);
   }
 
   function renderAddress(addr) {
@@ -88,7 +95,7 @@ permalink: /agenda/
       }
 
       container.innerHTML = elements.map(ev => `
-        <div style="margin-bottom: 2rem; border-bottom: 1px solid #ccc; padding-bottom: 1rem;">
+        <div style="margin-bottom: 2rem; border-bottom: 1px solid #e7e7e7; padding-bottom: 1rem;">
           <h2><a href="${ev.url}" target="_blank">${ev.title}</a></h2>
           <p><strong>Inizio:</strong> ${formatDate(ev.beginsOn)}</p>
           ${ev.endsOn ? `<p><strong>Fine:</strong> ${formatDate(ev.endsOn)}</p>` : ""}
