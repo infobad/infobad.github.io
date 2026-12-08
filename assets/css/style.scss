@@ -4,13 +4,9 @@
 @import "minima/skins/{{ site.minima.skin | default: 'classic' }}";
 @import "minima/initialize";
 
-/* Header e brand */
+/* Brand e colori principali */
 .site-header {
   border-top: 4px solid #0038A8;
-  border-bottom: 1px solid #d0d7de;
-  background-color: #ffffff;
-  position: relative;
-  z-index: 100;
 }
 
 .site-title,
@@ -26,89 +22,6 @@
   margin-right: 8px;
 }
 
-/* Navigazione e fix menu mobile */
-.site-nav {
-  background-color: #ffffff;
-}
-
-.site-nav .menu-icon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  color: #0038A8;
-}
-
-.site-nav .menu-icon svg {
-  width: 22px;
-  height: 22px;
-  fill: currentColor;
-  display: block;
-}
-
-.site-nav .page-link {
-  display: inline-block;
-  margin-left: 16px;
-  color: #111111;
-}
-
-.site-nav .page-link:first-child {
-  margin-left: 0;
-}
-
-.site-nav .page-link:visited {
-  color: #111111;
-}
-
-.site-nav .page-link:hover {
-  color: #0038A8;
-  border-bottom: 2px solid #F2B705;
-}
-
-@media screen and (max-width: 600px) {
-  .site-nav {
-    position: static;
-    float: right;
-    background-color: #ffffff;
-  }
-
-  .site-nav .menu-icon {
-    display: flex;
-    float: right;
-    width: 36px;
-    height: 30px;
-    text-align: center;
-    cursor: pointer;
-    color: #0038A8;
-  }
-
-  .site-nav .trigger {
-    clear: both;
-    display: none;
-    position: static;
-    width: 100%;
-    background-color: #ffffff;
-    border-top: 1px solid #d0d7de;
-    padding: 0.5rem 0;
-  }
-
-  .site-nav input[type="checkbox"]:checked ~ .trigger {
-    display: block;
-  }
-
-  .site-nav .page-link {
-    display: block;
-    padding: 0.45rem 0;
-    margin-left: 0;
-    border-bottom: none;
-  }
-
-  .site-nav .page-link:hover {
-    border-bottom: none;
-    color: #0038A8;
-  }
-}
-
-/* Link generali */
 a,
 a:visited {
   color: #0038A8;
@@ -118,20 +31,20 @@ a:hover {
   color: #00236b;
 }
 
-/* Intestazioni di sezione con Blu Reale */
-.page-content h2,
-.post-content h2 {
+.site-nav .page-link:hover {
   color: #0038A8;
-  margin-top: 1.75rem;
+  border-bottom: 2px solid #F2B705;
 }
 
+/* Titoli di sezione */
+.page-content h2,
+.post-content h2,
 .page-content h3,
 .post-content h3 {
   color: #0038A8;
-  margin-top: 1.4rem;
 }
 
-/* Homepage compatta e leggibile (mesi in italiano) */
+/* Homepage: lista con mesi in italiano visibile, nasconde solo la seconda lista automatica */
 .home .post-list {
   margin-left: 0;
   list-style: none;
@@ -159,12 +72,11 @@ a:hover {
   color: #57606a;
 }
 
-/* Mantiene visibile la prima .post-list (mesi in italiano) e nasconde l'eventuale seconda lista di Minima */
 .home > .post-list ~ .post-list {
   display: none;
 }
 
-/* Tabelle leggibili */
+/* Tabelle e immagini */
 table {
   width: 100%;
   border-collapse: collapse;
@@ -183,13 +95,12 @@ td {
   padding: 0.55rem 0.8rem;
 }
 
-/* Immagini responsive */
 img {
   max-width: 100%;
   height: auto;
 }
 
-/* Separatori orizzontali coerenti */
+/* Separatori e TOC automatico */
 .page-content hr,
 .post-content hr {
   border: 0;
@@ -197,7 +108,6 @@ img {
   margin: 1.75rem 0;
 }
 
-/* Indice automatico Kramdown (TOC) con linea uniforme e voci rientrate */
 .page-content #markdown-toc {
   background-color: transparent;
   margin-left: 0;
