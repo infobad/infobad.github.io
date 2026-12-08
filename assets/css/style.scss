@@ -41,6 +41,15 @@ body {
   background-color: #ffffff;
 }
 
+.site-nav .nav-trigger {
+  display: none;
+}
+
+.site-nav label[for="nav-trigger"] {
+  display: none;
+  cursor: pointer;
+}
+
 .site-nav .page-link {
   display: inline-block;
   margin-left: 1.1rem;
@@ -69,20 +78,21 @@ body {
     background-color: #ffffff;
   }
 
-  .site-nav .menu-icon {
+  .site-nav label[for="nav-trigger"] {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    float: right;
     width: 36px;
     height: 30px;
-    cursor: pointer;
     color: #0038A8;
   }
 
   .site-nav .menu-icon svg {
-    width: 22px;
-    height: 22px;
+    width: 18px;
+    height: 15px;
     fill: currentColor;
+    display: block;
   }
 
   .site-nav .trigger {
@@ -95,7 +105,7 @@ body {
     padding: 0.5rem 0;
   }
 
-  .site-nav input[type="checkbox"]:checked ~ .trigger {
+  .site-nav .nav-trigger:checked ~ .trigger {
     display: block;
   }
 
