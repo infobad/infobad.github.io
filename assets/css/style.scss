@@ -2,45 +2,33 @@
 ---
 
 .site-header {
-  background-color: #ffffff;
   border-top: 4px solid #0038A8;
-  border-bottom: 1px solid #d0d7de;
-  padding: 10px 0;
-}
-
-.site-header .wrapper {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 12px;
+  border-bottom: 1px solid #e8e8e8;
 }
 
 .site-title,
 .site-title:visited {
   color: #0038A8;
   font-weight: 700;
-  text-decoration: none;
-  display: inline-flex;
-  align-items: center;
 }
 
 .site-nav .page-link,
 .site-nav .page-link:visited {
-  color: #1f2328;
-  margin-left: 16px;
-  text-decoration: none;
-  font-weight: 500;
+  color: #111111;
 }
 
 .site-nav .page-link:hover {
   color: #0038A8;
-  border-bottom: 2px solid #F2B705;
-  padding-bottom: 2px;
+  text-decoration: underline;
+  text-decoration-color: #F2B705;
+  text-decoration-thickness: 2px;
 }
 
-.site-footer {
-  border-top: 1px solid #d0d7de;
-  padding: 20px 0;
-  color: #4b5563;
+a,
+a:visited {
+  color: #0038A8;
+}
+
+a:hover {
+  color: #00236b;
 }
