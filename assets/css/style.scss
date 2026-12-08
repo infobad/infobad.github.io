@@ -4,9 +4,23 @@
 @import "minima/skins/{{ site.minima.skin | default: 'classic' }}";
 @import "minima/initialize";
 
-/* Brand e colori principali */
+/* Forza modalità chiara */
+:root {
+  color-scheme: light;
+}
+
+body {
+  background-color: #ffffff;
+  color: #111111;
+}
+
+/* Header e brand */
 .site-header {
   border-top: 4px solid #0038A8;
+  border-bottom: 1px solid #d0d7de;
+  background-color: #ffffff;
+  position: relative;
+  z-index: 100;
 }
 
 .site-title,
@@ -22,6 +36,84 @@
   margin-right: 8px;
 }
 
+/* Navigazione desktop */
+.site-nav {
+  background-color: #ffffff;
+}
+
+.site-nav .page-link {
+  display: inline-block;
+  margin-left: 1.1rem;
+  color: #111111;
+  white-space: nowrap;
+}
+
+.site-nav .page-link:first-child {
+  margin-left: 0;
+}
+
+.site-nav .page-link:visited {
+  color: #111111;
+}
+
+.site-nav .page-link:hover {
+  color: #0038A8;
+  border-bottom: 2px solid #F2B705;
+}
+
+/* Menu mobile */
+@media screen and (max-width: 600px) {
+  .site-nav {
+    position: static;
+    float: right;
+    background-color: #ffffff;
+  }
+
+  .site-nav .menu-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 30px;
+    cursor: pointer;
+    color: #0038A8;
+  }
+
+  .site-nav .menu-icon svg {
+    width: 22px;
+    height: 22px;
+    fill: currentColor;
+  }
+
+  .site-nav .trigger {
+    clear: both;
+    display: none;
+    position: static;
+    width: 100%;
+    background-color: #ffffff;
+    border-top: 1px solid #d0d7de;
+    padding: 0.5rem 0;
+  }
+
+  .site-nav input[type="checkbox"]:checked ~ .trigger {
+    display: block;
+  }
+
+  .site-nav .page-link {
+    display: block;
+    padding: 0.45rem 0;
+    margin-left: 0;
+    border-bottom: none;
+    white-space: normal;
+  }
+
+  .site-nav .page-link:hover {
+    border-bottom: none;
+    color: #0038A8;
+  }
+}
+
+/* Link e titoli */
 a,
 a:visited {
   color: #0038A8;
@@ -31,12 +123,6 @@ a:hover {
   color: #00236b;
 }
 
-.site-nav .page-link:hover {
-  color: #0038A8;
-  border-bottom: 2px solid #F2B705;
-}
-
-/* Titoli di sezione */
 .page-content h2,
 .post-content h2,
 .page-content h3,
