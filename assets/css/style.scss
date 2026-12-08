@@ -170,7 +170,7 @@ a:hover {
   color: #0038A8;
 }
 
-/* Homepage: lista con mesi in italiano visibile, nasconde solo la seconda lista automatica */
+/* Homepage: lista con mesi in italiano visibile, nasconde solo la lista automatica extra di Minima */
 .home .post-list {
   margin-left: 0;
   list-style: none;
@@ -198,8 +198,32 @@ a:hover {
   color: #57606a;
 }
 
-.home > .post-list ~ .post-list {
+.home > .post-list ~ .post-list:not(.older-post-list) {
   display: none;
+}
+
+/* Post precedenti espandibili */
+.older-posts {
+  margin-top: 1.25rem;
+}
+
+.older-posts-toggle {
+  cursor: pointer;
+  color: #0038A8;
+  font-weight: 600;
+  font-size: 0.95rem;
+  list-style: none;
+}
+
+.older-posts-toggle:hover {
+  color: #00236b;
+  text-decoration: underline;
+  text-decoration-color: #F2B705;
+  text-underline-offset: 4px;
+}
+
+.older-post-list {
+  margin-top: 1rem;
 }
 
 /* Tabelle leggibili con intestazione Blu Reale */
