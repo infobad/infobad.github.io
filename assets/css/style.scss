@@ -33,3 +33,12 @@ a:visited {
 a:hover {
   color: #00236b;
 }
+
+.site-nav .page-link {
+  display: inline-block;
+  margin-left: 16px;
+}
+
+.site-nav .page-link:first-child {
+  margin-left: 0;
+}
