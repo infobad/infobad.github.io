@@ -15,6 +15,22 @@
   font-weight: 700;
 }
 
+.site-logo {
+  max-height: 36px;
+  width: auto;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+.site-nav .page-link {
+  display: inline-block;
+  margin-left: 16px;
+}
+
+.site-nav .page-link:first-child {
+  margin-left: 0;
+}
+
 .site-nav .page-link,
 .site-nav .page-link:visited {
   color: #111111;
@@ -34,11 +50,41 @@ a:hover {
   color: #00236b;
 }
 
-.site-nav .page-link {
-  display: inline-block;
-  margin-left: 16px;
+/* Intestazioni di sezione con Blu Reale */
+.page-content h2,
+.post-content h2,
+.home h2 {
+  color: #0038A8;
+  margin-top: 1.75rem;
 }
 
-.site-nav .page-link:first-child {
-  margin-left: 0;
+.page-content h3,
+.post-content h3 {
+  color: #0038A8;
+  margin-top: 1.4rem;
+}
+
+/* Tabelle leggibili (es. tabella quote nel Regolamento interno) */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.25rem 0;
+}
+
+th {
+  background-color: #0038A8;
+  color: #ffffff;
+  text-align: left;
+  padding: 0.6rem 0.8rem;
+}
+
+td {
+  border-bottom: 1px solid #d0d7de;
+  padding: 0.55rem 0.8rem;
+}
+
+/* Immagini responsive senza sbordare su schermi piccoli */
+img {
+  max-width: 100%;
+  height: auto;
 }
