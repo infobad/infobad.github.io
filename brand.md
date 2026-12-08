@@ -1,5 +1,5 @@
 ---
-title: Identità Visiva & Brand Kit
+title: Identità visiva e brand kit
 permalink: /brand/
 ---
 
@@ -26,42 +26,42 @@ La versione attuale segna la maturità visiva del club, abbandonando l'illustraz
 
 * **Dinamismo strutturale:** L'inclinazione costante delle lettere trasmette velocità senza ricorrere a linee o frecce decorative.
 * **Integrazione simbolica:** I due elementi chiave del badminton sono fusi direttamente nella tipografia — il reticolato 3×3 delle corde nella **O** e il volano stilizzato nella **U/V** — garantendo pulizia assoluta anche in dimensioni ridotte, sul ricamo e nella serigrafia tecnica.
-* **Nuova palette istituzionale:** Il passaggio al **Blu Reale** e al **Giallo Volano** rafforza il contrasto visivo e l'identità sportiva dell'associazione.
+* **Nuova palette istituzionale:** Il passaggio al blu reale e al giallo volano rafforza il contrasto visivo e l'identità sportiva dell'associazione.
 
-## Palette Colori Ufficiale (v3)
+## Palette colori ufficiale (v3)
 
 Per mantenere coerenza tra supporto digitale (sito web, social, grafiche) e produzione fisica (divise, ricamo, striscioni, stampa), utilizzare esclusivamente i seguenti valori cromatici pieni, **senza sfumature, ombre o contorni aggiuntivi**.
 
 | Campione | Colore | Ruolo | HEX | RGB | Utilizzo consigliato |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| <span style="display:inline-block;width:16px;height:16px;background-color:#0038A8;border-radius:3px;vertical-align:middle;"></span> | **Blu Reale** | Primario istituzionale | `#0038A8` | `0, 56, 168` | Lettering su sfondo chiaro, sfondo pieno per avatar social, base delle divise |
-| <span style="display:inline-block;width:16px;height:16px;background-color:#F2B705;border-radius:3px;vertical-align:middle;"></span> | **Giallo Volano** | Accento sportivo | `#F2B705` | `242, 183, 5` | Piume del volano nel logo, dettagli di richiamo grafico ad alta visibilità |
-| <span style="display:inline-block;width:16px;height:16px;background-color:#FFFFFF;border:1px solid #d0d7de;border-radius:3px;vertical-align:middle;"></span> | **Bianco Puro** | Neutro chiaro / Negativo | `#FFFFFF` | `255, 255, 255` | Sfondo standard, lettering in negativo su Blu Reale o Nero, stacchi di separazione |
-| <span style="display:inline-block;width:16px;height:16px;background-color:#000000;border-radius:3px;vertical-align:middle;"></span> | **Nero Grafico** | Neutro scuro / Monocromo | `#000000` | `0, 0, 0` | Versione bianco-nera monocromatica, sfondi scuri per varianti in negativo |
+| <span style="display:inline-block;width:16px;height:16px;background-color:#0038A8;border-radius:3px;vertical-align:middle;"></span> | **Blu reale** | Primario istituzionale | `#0038A8` | `0, 56, 168` | Lettering su sfondo chiaro, sfondo pieno per avatar social, base delle divise |
+| <span style="display:inline-block;width:16px;height:16px;background-color:#F2B705;border-radius:3px;vertical-align:middle;"></span> | **Giallo volano** | Accento sportivo | `#F2B705` | `242, 183, 5` | Piume del volano nel logo, dettagli di richiamo grafico ad alta visibilità |
+| <span style="display:inline-block;width:16px;height:16px;background-color:#FFFFFF;border:1px solid #d0d7de;border-radius:3px;vertical-align:middle;"></span> | **Bianco puro** | Neutro chiaro / negativo | `#FFFFFF` | `255, 255, 255` | Sfondo standard, lettering in negativo su blu reale o nero, stacchi di separazione |
+| <span style="display:inline-block;width:16px;height:16px;background-color:#000000;border-radius:3px;vertical-align:middle;"></span> | **Nero grafico** | Neutro scuro / monocromo | `#000000` | `0, 0, 0` | Versione bianco-nera monocromatica, sfondi scuri per varianti in negativo |
 
 ## Guida all'uso delle varianti
 
-* **Principale (Blu Reale su Bianco):** Variante predefinita per documenti ufficiali, intestazioni, locandine e sfondi chiari.
-* **Social & Avatar (Bianco/Giallo su Blu Reale):** Variante quadrata su campo pieno `#0038A8`, studiata per garantire massimo contrasto e riconoscibilità anche nei ritagli circolari di dimensioni molto ridotte.
-* **Monocromatica (Nero su Bianco):** Da impiegare per timbri, modulistica, stampe a un colore o incisioni.
-* **Negativa (Bianco su Nero):** Indicata per fondi scuri, abbigliamento tecnico nero o grafiche ad alto contrasto.
+* **Principale (blu reale su bianco):** Variante predefinita per documenti ufficiali, intestazioni, locandine e sfondi chiari.
+* **Social e avatar (bianco/giallo su blu reale):** Variante quadrata su campo pieno `#0038A8`, studiata per garantire massimo contrasto e riconoscibilità anche nei ritagli circolari di dimensioni molto ridotte.
+* **Monocromatica (nero su bianco):** Da impiegare per timbri, modulistica, stampe a un colore o incisioni.
+* **Negativa (bianco su nero):** Indicata per fondi scuri, abbigliamento tecnico nero o grafiche ad alto contrasto.
 
 ### Regole di rispetto
 1. **Non deformare** le proporzioni orizzontali o verticali del logotipo.
 2. **Non alterare** l'inclinazione del carattere né sostituire i font.
 3. **Mantenere sempre un margine libero** attorno al marchio almeno pari all'altezza della parola *BADMINTON*.
 
-## Download Risorse Grafiche
+## Download risorse grafiche
 
 I file ufficiali pronti per la stampa, il web e i canali social sono disponibili nei seguenti formati:
 
-* **Logo Principale (Orizzontale — Blu Reale su Bianco):** [Scarica](/assets/images/brand/logo_badminton_motus_v30_primary.jpg)
-* **Logo Quadrato / Social (Bianco e Giallo su Blu Reale):** [Scarica](/assets/images/brand/logo_badminton_motus_v30_secondary_inv.jpg)
-* **Logo Quadrato (Blu Reale su Bianco):** [Scarica](/assets/images/brand/logo_badminton_motus_v30_secondary.jpg)
-* **Versione Monocromatica (Nero su Bianco — Orizzontale):** [Scarica](/assets/images/brand/logo_badminton_motus_v30_primary_bw.jpg)
-* **Versione Monocromatica Quadrata (Nero su Bianco):** [Scarica](/assets/images/brand/logo_badminton_motus_v30_secondary_bw.jpg)
-* **Versione Negativa Quadrata (Bianco su Nero):** [Scarica](/assets/images/brand/logo_badminton_motus_v30_secondary_bw_inv.jpg)
+* **Logo principale (orizzontale — blu reale su bianco):** [Scarica](/assets/images/brand/logo_badminton_motus_v30_primary.jpg)
+* **Logo quadrato / social (bianco e giallo su blu reale):** [Scarica](/assets/images/brand/logo_badminton_motus_v30_secondary_inv.jpg)
+* **Logo quadrato (blu reale su bianco):** [Scarica](/assets/images/brand/logo_badminton_motus_v30_secondary.jpg)
+* **Versione monocromatica (nero su bianco — orizzontale):** [Scarica](/assets/images/brand/logo_badminton_motus_v30_primary_bw.jpg)
+* **Versione monocromatica quadrata (nero su bianco):** [Scarica](/assets/images/brand/logo_badminton_motus_v30_secondary_bw.jpg)
+* **Versione negativa quadrata (bianco su nero):** [Scarica](/assets/images/brand/logo_badminton_motus_v30_secondary_bw_inv.jpg)
 
-### Archivio Storico
-* **Logo v1 (Illustrativo originale):** [Scarica PNG](/assets/images/brand/logo_badminton_motus_v10.png)
-* **Logo v2 (Stemma circolare):** [Scarica PNG](/assets/images/brand/logo_badminton_motus_v20_primary.png)
+### Archivio storico
+* **Logo v1 (illustrativo originale):** [Scarica PNG](/assets/images/brand/logo_badminton_motus_v10.png)
+* **Logo v2 (stemma circolare):** [Scarica PNG](/assets/images/brand/logo_badminton_motus_v20_primary.png)
