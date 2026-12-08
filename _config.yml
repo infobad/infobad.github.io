@@ -1,10 +1,14 @@
 # Site settings
-title: Infobad
+title: Infobad — Associazione Badminton Motus
 email: crivellino@gmail.com
-description: > # this means to ignore newlines until "baseurl:"
-  Informazioni per l'Associazione Badminton Motus.
+description: >-
+  Sito informativo dell'Associazione Badminton Motus (Massagno / Muzzano, Ticino):
+  badminton amatoriale per adulti di livello intermedio-avanzato (18+), documenti, agenda e regolamenti.
 baseurl: "" # the subpath of your site, e.g. /blog/
 url: "https://infobad.github.io" # the base hostname & protocol for your site
+lang: it-CH
+author:
+  name: Associazione Badminton Motus
 # twitter_username: capradellenevi
 github_username: infobad
 logo: "/assets/logo_badminton_motus.png"
@@ -19,6 +23,8 @@ future: true
 remote_theme: jekyll/minima
 plugins:
   - jekyll-remote-theme
+  - jekyll-seo-tag
+  - jekyll-sitemap
 
 minima:
   skin: auto

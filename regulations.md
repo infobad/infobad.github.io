@@ -7,6 +7,9 @@ permalink: /regulations/
 [bwflb]: https://www.worldbadminton.com/rules/documents/20210524_rulesBooklet.pdf "Laws of Badminton"
 [bwfsrb]: https://system.bwfbadminton.com/documents/folder_1_81/Regulations/Simplified-Rules/Simplified%20Rules%20of%20Badminton%20-%20Dec%202015.pdf "Simplified Rules of Badminton"
 
+* TOC
+{:toc}
+
 ## Campo per il Badminton
 
 Le dimensioni del campo sono stabilite dalla [Badminton World Federation (BWF)][bwf]. L'illustrazione che segue è liberamente tratta da Internet.
