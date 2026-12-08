@@ -52,8 +52,7 @@ a:hover {
 
 /* Intestazioni di sezione con Blu Reale */
 .page-content h2,
-.post-content h2,
-.home h2 {
+.post-content h2 {
   color: #0038A8;
   margin-top: 1.75rem;
 }
@@ -62,6 +61,34 @@ a:hover {
 .post-content h3 {
   color: #0038A8;
   margin-top: 1.4rem;
+}
+
+/* Homepage compatta e leggibile */
+.home .post-list {
+  margin-left: 0;
+  list-style: none;
+}
+
+.home .post-list > li {
+  margin-bottom: 1rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.home .post-list > li:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.home .post-list-title {
+  margin: 0.2rem 0 0;
+  font-size: 1.15rem;
+  line-height: 1.35;
+}
+
+.home .post-meta {
+  font-size: 0.85rem;
+  color: #57606a;
 }
 
 /* Tabelle leggibili (es. tabella quote nel Regolamento interno) */

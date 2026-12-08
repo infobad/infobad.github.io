@@ -12,10 +12,9 @@ title: Posts
       {% assign mese_index = post.date | date: "%-m" | minus: 1 %}
       <li>
         <span class="post-meta">{{ post.date | date: "%-d" }} {{ mesi[mese_index] }} {{ post.date | date: "%Y" }}</span>
-
-        <h2>
-          <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
-        </h2>
+        <h3 class="post-list-title">
+          <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+        </h3>
       </li>
     {% endfor %}
   </ul>
