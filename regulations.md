@@ -12,9 +12,63 @@ permalink: /regulations/
 
 ## Campo per il Badminton
 
-Le dimensioni del campo sono stabilite dalla [Badminton World Federation (BWF)][bwf]. L'illustrazione che segue è liberamente tratta da Internet.
+Le dimensioni del campo sono stabilite dalla [Badminton World Federation (BWF)][bwf].
 
-![Dimensioni del campo](/assets/court_dimensions.jpg)
+<img src="/assets/court_dimensions.png"
+     alt="Dimensioni del campo da badminton"
+     width="700"
+     style="max-width: 100%; height: auto;">
+
+Origine dell'immagine: <a href="https://commons.wikimedia.org/wiki/File:BadmintonCourt_with_Measurements.svg">
+  norro
+</a>, Public domain, via Wikimedia Commons.
+
+### Dimensioni e delimitazione del campo
+
+Il campo da badminton è rettangolare e viene utilizzato sia per il singolare sia per il doppio. Le dimensioni esterne sono:
+- **Lunghezza:** 13,40 metri.
+- **Larghezza nel doppio:** 6,10 metri.
+- **Larghezza nel singolare:** 5,18 metri.
+
+Tutte le linee di delimitazione hanno una larghezza di 40 mm e fanno parte dell'area che delimitano. Pertanto, se il volano tocca una linea, è considerato dentro.
+
+### Campo da singolare
+
+Nel singolare il campo è più stretto rispetto al doppio:
+- Si utilizzano le linee laterali interne.
+- Si utilizza tutta la lunghezza del campo, fino alla linea di fondo.
+- Le fasce laterali comprese tra le linee interne ed esterne sono fuori.
+
+### Campo da doppio
+
+Nel doppio si utilizza il campo più largo:
+- Si utilizzano le linee laterali esterne.
+- Si utilizza tutta la lunghezza del campo, fino alla linea di fondo.
+- Le fasce laterali comprese tra le linee interne ed esterne sono dentro.
+
+### Area di servizio
+
+L'area di servizio è delimitata diversamente rispetto all'area di gioco.
+
+**Nel singolare:**
+- Larghezza delimitata dalle linee laterali interne.
+- Limite anteriore: linea di servizio corta.
+- Limite posteriore: linea di fondo.
+
+**Nel doppio:**
+- Larghezza delimitata dalle linee laterali esterne.
+- Limite anteriore: linea di servizio corta.
+- Limite posteriore: linea di servizio lunga del doppio, situata 76 cm prima della linea di fondo.
+
+Una volta che il servizio è stato regolarmente restituito, si utilizza l'intera area di gioco: anche nel doppio, la fascia compresa tra la linea di servizio lunga e la linea di fondo torna a essere valida.
+
+### La rete
+
+La rete divide il campo in due metà uguali e presenta le seguenti altezze:
+- **Al centro:** 1,524 metri.
+- **In corrispondenza dei pali:** 1,55 metri.
+
+I pali sono posizionati sulle linee laterali esterne del doppio, indipendentemente dal fatto che si giochi in singolare o in doppio.
 
 ## Regole del Badminton
 
@@ -93,6 +147,15 @@ A & B giocano in doppio contro C & D. A & B hanno vinto il lancio in aria del vo
 |-----------------------------------+------------+-------------+------------+------------|
 | A & B guadagnano un punto<br/>A & B si scambiano le aree<br/>A serve ora da destra<br/>C & D mantengono le posizioni             | 4:3        | Destra      | A serve D  | C & D      |
 |-----------------------------------+------------+-------------+------------+------------|
+
+### Altezza e modalità del servizio
+
+Il servizio deve rispettare alcune condizioni tecniche:
+- **Altezza:** al momento del contatto con la racchetta, l'intero volano deve trovarsi a un'altezza inferiore a 1,15 metri dalla superficie del campo.
+- **Contatto:** la racchetta deve colpire inizialmente la base del volano.
+- **Rilascio:** il volano deve essere lasciato senza imprimergli rotazione.
+- **Movimento:** il movimento della racchetta deve proseguire in avanti senza interruzioni dall'inizio del servizio fino al contatto con il volano.
+- **Posizione dei piedi:** una parte di entrambi i piedi del battitore e del ricevitore deve rimanere a contatto con il terreno, in posizione stazionaria, dall'inizio del servizio fino al suo completamento.
 
 ## Casi particolari e situazioni di gioco
 
