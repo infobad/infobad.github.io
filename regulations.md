@@ -19,7 +19,7 @@ Le dimensioni del campo sono stabilite dalla [Badminton World Federation (BWF)][
      width="400"
      style="max-width: 100%; height: auto;">
 
-Origine dell'immagine: <a href="https://commons.wikimedia.org/wiki/File:BadmintonCourt_with_Measurements.svg">norro</a>, Public domain, via Wikimedia Commons.
+Origine dell'immagine: <a href="https://commons.wikimedia.org/wiki/File:BadmintonCourt_with_Measurements.svg">norro</a>, public domain, via Wikimedia Commons.
 
 ### Dimensioni e delimitazione del campo
 
