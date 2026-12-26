@@ -58,7 +58,7 @@ Segue una libera traduzione. Il documento originale in lingua inglese è scarica
 
 ### Servizio nel doppio
 
-* Quando una coppia conquista il servizio, dispone di un solo turno di servizio. Quando perde uno scmabio, il servizio passa alla coppia avversaria.
+* Quando una coppia conquista il servizio, dispone di un solo turno di servizio. Quando perde uno scambio, il servizio passa alla coppia avversaria.
 
 * Il servizio passa alternativamente ai giocatori come illustrato nel diagramma più in basso.
 
