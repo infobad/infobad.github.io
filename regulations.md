@@ -16,7 +16,7 @@ Le dimensioni del campo sono stabilite dalla [Badminton World Federation (BWF)][
 
 <img src="/assets/court_dimensions.png"
      alt="Dimensioni del campo da badminton"
-     width="700"
+     width="400"
      style="max-width: 100%; height: auto;">
 
 Origine dell'immagine: <a href="https://commons.wikimedia.org/wiki/File:BadmintonCourt_with_Measurements.svg">
