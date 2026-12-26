@@ -34,7 +34,7 @@ Segue una libera traduzione. Il documento originale in lingua inglese è scarica
 
 * Il lato vincitore di uno scambio aggiunge un punto al proprio punteggio.
 
-* Sul 14 pari il lato che guadagna 2 punti consecutivi si aggiudica il set.
+* Sul 14 pari, il lato che raggiunge per primo un vantaggio di 2 punti si aggiudica il set.
 
 * Sul 20 pari il lato che per primo arriva a 21 si aggiudica il set.
 
@@ -42,7 +42,7 @@ Segue una libera traduzione. Il documento originale in lingua inglese è scarica
 
 ### Intervallo e cambio delle parti
 
-* Quando il lato vincente raggiunge gli 8 punti, i giocatori hanno 60 secondi di intervallo.
+* Quando un dei due lati raggiunge per primo gli 8 punti, i giocatori hanno 60 secondi di intervallo.
 
 * È permesso un intervallo di due minuti fra i set.
 
@@ -58,7 +58,7 @@ Segue una libera traduzione. Il documento originale in lingua inglese è scarica
 
 ### Servizio nel doppio
 
-* Ogni coppia di giocatori ha un solo 'servizio'.
+* Quando una coppia conquista il servizio, dispone di un solo turno di servizio. Quando perde uno scmabio, il servizio passa alla coppia avversaria.
 
 * Il servizio passa alternativamente ai giocatori come illustrato nel diagramma più in basso.
 
